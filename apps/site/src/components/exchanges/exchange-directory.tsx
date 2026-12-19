@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ArrowUpRight, Search } from "lucide-react";
+import { Search } from "lucide-react";
 import { cn } from "@hummingbot/ui";
 import {
   type Exchange,
@@ -12,20 +12,11 @@ import {
 
 /** Colored dot per market type — neutral badge text keeps contrast safe in both themes. */
 const TYPE_DOT: Record<MarketType, string> = {
-  "CLOB Spot": "bg-brand-teal",
-  "CLOB Perp": "bg-sky-400",
+  "CLOB Spot": "bg-primary",
+  "CLOB Perp": "bg-indigo-400",
   "AMM DEX": "bg-fuchsia-400",
   "CLMM DEX": "bg-amber-400",
 };
-
-function TypeBadge({ type }: { type: MarketType }) {
-  return (
-    <span className="inline-flex items-center gap-1.5 rounded-md border border-ink-800 bg-ink-900/60 px-2 py-0.5 text-xs font-medium text-ink-300">
-      <span className={cn("size-1.5 shrink-0 rounded-full", TYPE_DOT[type])} aria-hidden="true" />
-      {type}
-    </span>
-  );
-}
 
 export function ExchangeDirectory({ exchanges }: { exchanges: Exchange[] }) {
   const [filter, setFilter] = useState<MarketType | "All">("All");
@@ -54,7 +45,7 @@ export function ExchangeDirectory({ exchanges }: { exchanges: Exchange[] }) {
               className={cn(
                 "inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                 filter === t
-                  ? "border-brand-teal bg-brand-teal text-ink-950"
+                  ? "border-primary bg-primary text-primary-foreground"
                   : "border-ink-800 text-ink-400 hover:border-ink-700 hover:text-foreground",
               )}
             >
@@ -89,30 +80,28 @@ export function ExchangeDirectory({ exchanges }: { exchanges: Exchange[] }) {
         {shown.length} {shown.length === 1 ? "exchange" : "exchanges"}
       </p>
 
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {/* A compact index: one line per exchange, its market types as dots
+          (the filter chips above double as the legend). */}
+      <ul className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
         {shown.map((e) => (
-          <a
-            key={e.slug}
-            href={exchangeDocsUrl(e)}
-            target="_blank"
-            rel="noreferrer"
-            className="group flex flex-col gap-3 rounded-xl border border-ink-800 bg-card p-4 transition-colors hover:border-ink-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          >
-            <div className="flex items-center justify-between">
-              <span className="font-semibold text-foreground">{e.name}</span>
-              <ArrowUpRight
-                className="size-4 shrink-0 text-ink-600 transition-colors group-hover:text-brand-teal"
-                aria-hidden="true"
-              />
-            </div>
-            <div className="flex flex-wrap gap-1.5">
-              {e.types.map((t) => (
-                <TypeBadge key={t} type={t} />
-              ))}
-            </div>
-          </a>
+          <li key={e.slug}>
+            <a
+              href={exchangeDocsUrl(e)}
+              target="_blank"
+              rel="noreferrer"
+              className="group flex h-11 items-center justify-between gap-3 border-b border-ink-800 text-sm transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <span className="truncate font-medium text-foreground group-hover:text-primary">{e.name}</span>
+              <span className="flex shrink-0 items-center gap-1.5" title={e.types.join(", ")}>
+                {e.types.map((t) => (
+                  <span key={t} className={cn("size-2 rounded-full", TYPE_DOT[t])} aria-hidden="true" />
+                ))}
+                <span className="sr-only">{e.types.join(", ")}</span>
+              </span>
+            </a>
+          </li>
         ))}
-      </div>
+      </ul>
 
       {shown.length === 0 && (
         <p className="rounded-xl border border-dashed border-ink-800 py-12 text-center text-ink-500">

@@ -25,19 +25,22 @@ const logo = (
     ? { name, kind, dark: `${base}-dark.png`, light: `${base}-light.png` }
     : { name, kind, dark: `${base}.png` };
 
-/** Exchanges / protocols (CLOB + DEX) shown in the "used by" + exchanges grids. */
+/**
+ * Exchanges / protocols that sponsor Hummingbot, in the order hummingbot.org
+ * shows them ("Sponsored by Leading Exchanges and Protocols").
+ */
 export const exchanges: Logo[] = [
   logo("Binance", "binance", "exchange"),
-  logo("Gate.io", "gate", "exchange"),
-  logo("OKX", "okx", "exchange"),
   logo("Hyperliquid", "hyperliquid", "exchange"),
-  logo("Derive", "derive", "exchange"),
-  logo("dYdX", "dydx", "exchange"),
+  logo("OKX", "okx", "exchange"),
+  logo("Bitget", "bitget", "exchange"),
+  logo("Gate", "gate", "exchange"),
   logo("KuCoin", "kucoin-logo", "exchange"),
-  logo("HTX", "htx-logo", "exchange"),
   logo("XRPL", "xrpl", "exchange"),
-  logo("Vega", "vega", "exchange"),
-  logo("Ripple", "ripple", "exchange"),
+  logo("Backpack", "backpack", "exchange"),
+  logo("Derive", "derive", "exchange"),
+  logo("Orca", "orca", "exchange"),
+  logo("Meteora", "meteora", "exchange"),
 ];
 
 /** Investors / institutions / press for the "used by" strip. */

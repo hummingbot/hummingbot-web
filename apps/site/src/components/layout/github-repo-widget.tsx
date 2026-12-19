@@ -1,11 +1,6 @@
 import { Github, Star } from "lucide-react";
 import { formatStars } from "@/lib/github";
 
-/**
- * Minimal GitHub link for the navbar — logo · star count. Presentational; the
- * parent fetches the star count (lib/github getRepoStats) and passes it in. The
- * count hides gracefully when unavailable (offline build / API rate-limit).
- */
 export function GithubRepoWidget({
   repo,
   href,
@@ -21,12 +16,12 @@ export function GithubRepoWidget({
       target="_blank"
       rel="noreferrer"
       aria-label={`${repo} on GitHub`}
-      className="inline-flex items-center gap-2 text-sm text-ink-300 transition-colors hover:text-foreground"
+      className="inline-flex h-8 items-center gap-2 rounded-full border border-border/80 bg-card/60 px-3 font-mono text-xs text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <Github className="size-5 shrink-0" aria-hidden="true" />
+      <Github className="size-3.5 shrink-0" aria-hidden="true" />
       {stars != null && (
-        <span className="inline-flex items-center gap-1 tabular-nums">
-          <Star className="size-4" aria-hidden="true" />
+        <span className="inline-flex items-center gap-1 tabular-nums text-foreground">
+          <Star className="size-3 text-primary" aria-hidden="true" />
           {formatStars(stars)}
         </span>
       )}

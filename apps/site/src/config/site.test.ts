@@ -6,7 +6,7 @@ describe("site config", () => {
     expect(githubOrg).toBeTruthy();
     expect(urls.github).toMatch(/^https:\/\/github\.com\//);
     expect(urls.discord).toMatch(/^https?:\/\//);
-    expect(urls.docs).toMatch(/^https?:\/\//);
+    expect(urls.docs).toBe("/docs");
   });
 
   it("has a non-empty nav; internal items are root-relative, external are absolute", () => {
@@ -22,15 +22,20 @@ describe("site config", () => {
     }
   });
 
-  it("has a Hub menu covering all three primitive types", () => {
-    const hub = nav.find((i) => i.label === "Hub");
-    expect(hub?.children?.map((c) => c.label)).toEqual(["Strategies", "Routines", "Skills"]);
+  it("links Strategies (the Strategy Library) and Learn (Education) out to Botcamp", () => {
+    const strategies = nav.find((i) => i.label === "Strategies");
+    expect(strategies?.href).toBe(urls.strategyLibrary);
+    expect(strategies?.external).toBe(true);
+    const learn = nav.find((i) => i.label === "Learn");
+    expect(learn?.href).toBe(urls.education);
+    expect(learn?.external).toBe(true);
   });
 
-  it("links Blog to the internal /blog route", () => {
-    const blog = nav.find((i) => i.label === "Blog");
+  it("puts Reporting and Solutions in the header, and Blog under About", () => {
+    expect(nav.find((i) => i.label === "Reporting")?.href).toBe("/reporting");
+    expect(nav.find((i) => i.label === "Solutions")?.href).toBe(urls.solutions);
+    const blog = nav.find((i) => i.label === "About")?.children?.find((c) => c.label === "Blog");
     expect(blog?.href).toBe("/blog");
-    expect(blog?.external).toBeFalsy();
     expect(urls.blog).toBe("/blog");
   });
 

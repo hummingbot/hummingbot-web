@@ -128,7 +128,7 @@ export default async function BlogPostPage({
 
       {related.length > 0 && (
         <section className="border-t border-ink-800 bg-ink-999/40">
-          <div className="mx-auto w-full max-w-6xl px-4 py-16">
+          <div className="mx-auto w-full max-w-7xl px-4 py-16 md:px-6">
             <h2 className="mb-8 text-2xl font-bold tracking-tight">Related posts</h2>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p) => (

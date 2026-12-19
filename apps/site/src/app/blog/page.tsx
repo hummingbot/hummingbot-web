@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { PageIntro, pageContainer } from "@/components/layout/page-intro";
 import { FeaturedCard } from "@/components/blog/post-card";
 import { CategoryFilter } from "@/components/blog/category-filter";
-import { GradientText } from "@hummingbot/ui";
 import { allCategories, getAllPostMeta, getFeaturedPost, toMeta } from "@/lib/blog";
 
 export const metadata: Metadata = {
@@ -20,18 +20,17 @@ export default function BlogIndexPage() {
   return (
     <>
       <SiteHeader />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-16">
-        <header className="mb-12">
-          <h1 className="text-balance text-4xl font-bold tracking-tight sm:text-5xl">
-            The Hummingbot <GradientText>Blog</GradientText>
-          </h1>
-          <p className="mt-4 max-w-2xl text-pretty text-lg text-ink-400">
-            Product releases, strategy deep-dives, market-making tutorials,
-            governance updates, and stories from the community.
-          </p>
-        </header>
+      <main className={`${pageContainer} flex-1 pb-16`}>
+        <PageIntro
+          title={
+            <>
+              The Hummingbot <span className="brand-highlight text-primary">Blog</span>
+            </>
+          }
+          lede="Product releases, strategy deep-dives, market-making tutorials, governance updates, and stories from the community."
+        />
 
-        <section className="mb-16" aria-label="Featured post">
+        <section className="mb-12" aria-label="Featured post">
           <FeaturedCard post={featured} />
         </section>
 
