@@ -11,7 +11,7 @@ It's been just over two months since the launch of our Liquidity Mining program.
 
 In this post, we introduce Lorenzo Boyice, a relatively new member of our community who has consistently ranked in the Weekly Top 10 for the past few weeks. In 2010, he faced a dilemma when hackers demanded a 21 Bitcoin ransom to unlock his computer files. Now, as a software engineer, he began investing in cryptocurrencies in late 2018/early 2019. Through liquidity mining, his current monthly return ranges between 3-5%.
 
-**Disclaimer: The views expressed in this interview are solely those of the interviewee and do not represent the opinions of hummingbot.io. Hummingbot does not guarantee nor claim to guarantee profits.**
+**Disclaimer: The views expressed in this interview are solely those of the interviewee and do not represent the opinions of Hummingbot. Hummingbot does not guarantee nor claim to guarantee profits.**
 
 ### Could you share a bit about your background?
 
@@ -77,10 +77,7 @@ Trust your instincts and make decisive choices. It's important to commit to a de
 
 ### Learn More
 
-- [Hummingbot Miner’s app](https://miners.hummingbot.io): current liquidity mining campaigns
-- [Hummingbot Help Center](https://support.hummingbot.io/)
 - [Liquidity mining free trainings](https://www.eventbrite.com/e/learn-to-use-hummingbot-crypto-market-making-live-training-session-tickets-100968806418)
 - [Liquidity mining whitepaper](https://docs.hummingbot.org/liquidity-mining.pdf)
-- [Getting started](https://support.hummingbot.io/miner/getting-started)
 
-For exchanges and projects interested in liquidity mining, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+For exchanges and projects interested in liquidity mining, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org).

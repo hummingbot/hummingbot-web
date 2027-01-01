@@ -52,11 +52,9 @@ NEM Group supports the development of Symbol from NEM, a trusted and secure ente
 NEM Group comprises three separate entities: NEM Software, NEM Trading, and NEM Ventures. NEM Group shapes the future of blockchain by nurturing a strong and healthy ecosystem that will contribute to the development of blockchain technology for generations to come.
 
 For more information:
-* [Hummingbot Miner’s app](https://miner.hummingbot.io/): current liquidity mining campaigns
 * [NEM liquidity mining quick start guide](https://www.youtube.com/watch?v=7Hc1IciDM7w)
 * [NEM liquidity mining demo](https://www.youtube.com/watch?v=YKt42GOIX_Q)
-* [Hummingbot Help Center](https://support.hummingbot.io/)
 * [Liquidity mining whitepaper](https://coinalpha.com/liquidity-mining-policy)
-* [Join the discussion](https://discord.hummingbot.io)
+* [Join the discussion](https://discord.gg/hummingbot)
 
-For exchanges and projects that would like to learn more about liquidity mining, please contact us at partnerships@hummingbot.io.
+For exchanges and projects that would like to learn more about liquidity mining, please contact us at operations@hummingbot.org.

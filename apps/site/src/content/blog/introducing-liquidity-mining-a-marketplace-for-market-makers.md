@@ -127,4 +127,4 @@ But until now, the long tail of crypto assets has faced an unfair disadvantage. 
 - [Download Hummingbot](https://github.com/hummingbot/hummingbot)
 - [Hummingbot whitepaper](https://docs.hummingbot.org/hummingbot.pdf)
 
-For exchanges and token issuers interested to learn more about liquidity mining campaigns, please contact us at [partnerships@hummingbot.io](mailto:partnerships@hummingbot.io).
+For exchanges and token issuers interested to learn more about liquidity mining campaigns, please contact us at [operations@hummingbot.org](mailto:operations@hummingbot.org).

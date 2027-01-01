@@ -4231,46 +4231,6 @@
     {
       "type": "strategy",
       "namespace": "hummingbot",
-      "name": "liquidity-mining",
-      "summary": "Spread orders across multiple pairs in one exchange to earn liquidity-mining rewards while managing inventory.",
-      "description": "Spread orders across multiple pairs in one exchange to earn liquidity-mining rewards while managing inventory.",
-      "tags": [
-        "Liquidity Provision",
-        "V1"
-      ],
-      "exchanges": [],
-      "categories": [
-        "Liquidity Provision"
-      ],
-      "license": "Apache-2.0",
-      "runtime": "hummingbot",
-      "latest": "1.0.0",
-      "versions": [
-        "1.0.0"
-      ],
-      "updated": "2026-05-29",
-      "certified": true,
-      "hasSource": true,
-      "hasVideo": false,
-      "authorName": "Hummingbot Foundation",
-      "subtype": "v1",
-      "repoURL": "https://github.com/hummingbot/hummingbot/blob/main/hummingbot/strategy/liquidity_mining",
-      "files": [
-        {
-          "name": "liquidity_mining.py",
-          "lang": "python",
-          "lines": 600
-        },
-        {
-          "name": "liquidity_mining_config_map.py",
-          "lang": "python",
-          "lines": 162
-        }
-      ]
-    },
-    {
-      "type": "strategy",
-      "namespace": "hummingbot",
       "name": "perpetual-market-making",
       "summary": "Market making on perpetual-swap markets, with leverage and position management.",
       "description": "Market making on perpetual-swap markets, with leverage and position management.",
