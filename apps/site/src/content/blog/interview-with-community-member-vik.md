@@ -19,7 +19,7 @@ Over four months have passed since we initiated Liquidity Mining. With an increa
 
 Vik embarked on her Bitcoin journey in December 2017, purchasing at the market peak. Despite significant losses in the following year, she persevered, refining her trading strategies and eventually discovering the benefits of liquidity mining. Currently, she achieves a monthly return of approximately 5-7% through this approach.
 
-**Disclaimer: The following interview does not constitute financial advice. The opinions expressed are solely those of the interviewee and do not reflect the views of hummingbot.io. Hummingbot does not promise or guarantee any profits.**
+**Disclaimer: The following interview does not constitute financial advice. The opinions expressed are solely those of the interviewee and do not reflect the views of Hummingbot. Hummingbot does not promise or guarantee any profits.**
 
 ### Can you share a bit about your background?
 

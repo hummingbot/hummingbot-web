@@ -11,7 +11,7 @@ It's been just over two months since the launch of the $ONE Makers liquidity bou
 
 In this post, we're excited to introduce Dominator008, who clinched the **#1** spot in the August reward period and has earned **over 10 ETH** in the previous period. Dominator008, a software engineer by profession with a deeply technical background, joined $ONE Makers in mid-July. He is currently utilizing hummingbot to trade various pairs, including ONE.
 
-*Disclaimer: This interview is not financial advice. The views expressed are solely those of the interviewee and do not represent the opinions of hummingbot.io. Hummingbot does not guarantee or claim to guarantee profits.*
+*Disclaimer: This interview is not financial advice. The views expressed are solely those of the interviewee and do not represent the opinions of Hummingbot. Hummingbot does not guarantee or claim to guarantee profits.*
 
 ![](/blog/interview-with-liquidity-miner-dominator008/image1.jpeg)
 
